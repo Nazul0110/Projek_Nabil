@@ -105,3 +105,8 @@ Catatan
     -Sistem login & register.
     -Manajemen produk oleh admin.
     -Penyimpanan pesanan nyata.
+<img width="461" height="1003" alt="Screenshot 2025-12-10 173205" src="https://github.com/user-attachments/assets/89e0de78-31a2-49f8-a63b-19b92b7fdeae" />
+<img width="466" height="993" alt="Screenshot 2025-12-10 173332" src="https://github.com/user-attachments/assets/5bfebbba-a174-45f6-9425-df88d4eb6062" />
+<img width="456" height="993" alt="Screenshot 2025-12-10 173359" src="https://github.com/user-attachments/assets/fc08f200-90e6-4d47-b1a7-fb9e1c4256cb" />
+<img width="453" height="997" alt="Screenshot 2025-12-10 173408" src="https://github.com/user-attachments/assets/933fedae-2157-404e-b1d0-972bd4cb8c41" />
+<img width="461" height="995" alt="Screenshot 2025-12-10 173418" src="https://github.com/user-attachments/assets/b9388249-65e1-48c2-b757-241ca1083fb7" />
